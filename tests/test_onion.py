@@ -126,6 +126,9 @@ def main():
         drows = demo.search("privacy")
         check("demo search works", len(drows) >= 2)
         check("demo labeled", all("[demo]" in (r["title"] or "") for r in demo.recent()))
+        index.close()
+        index2.close()
+        demo.close()
     print("%d passed" % passed)
 
 
