@@ -388,6 +388,10 @@ class Index:
         self.conn = open_db(self.path)
         self.lock = threading.Lock()
 
+    def close(self):
+        with self.lock:
+            self.conn.close()
+
     def add_seed(self, url):
         url = norm_url(url)
         if not url or not valid_onion(url_host(url)):
