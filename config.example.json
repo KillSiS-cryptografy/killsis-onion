@@ -1,0 +1,35 @@
+{
+    "allowed_types": [
+        "text/html",
+        "text/plain",
+        "application/xhtml+xml"
+    ],
+    "blocklist": [
+        "child porn",
+        "csam",
+        "child sexual",
+        "preteen",
+        "lolita",
+        "underage sex",
+        "hurtcore"
+    ],
+    "db_path": "killsis-onion.db",
+    "delay_seconds": 1.0,
+    "demo_db_path": "killsis-onion-demo.db",
+    "filter_enabled": true,
+    "max_bytes": 2097152,
+    "max_depth": 3,
+    "onion_only": true,
+    "pages_per_run": 200,
+    "per_host_delay": 2.0,
+    "respect_robots": true,
+    "results_per_page": 10,
+    "seeds_file": "seeds.txt",
+    "snippet_chars": 220,
+    "stale_days": 14,
+    "timeout": 30,
+    "tor_host": "127.0.0.1",
+    "tor_port": 9050,
+    "user_agent": "killsis-onion/1.0",
+    "workers": 4
+}
