@@ -78,12 +78,6 @@ search never leaves your machine.
 This is a research tool. What you crawl and keep is your responsibility;
 follow the laws where you live.
 
-## Windows exe
-
-GitHub Actions builds killsis-onion.exe on every push (artifact) and
-attaches it to releases on version tags. Locally on Windows: build.bat.
-You still need Tor running next to it, same as above.
-
 ## Limits
 
 Coverage is whatever you crawl, speed is Tor speed, and a lot of onion
